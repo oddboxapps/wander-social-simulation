@@ -1,0 +1,15 @@
+MUSIC FOR THE MUSIC STATION
+
+Put your songs in this folder.
+
+- Formats: MP3, M4A (AAC), OGG or WAV. WMA does not play in Chrome.
+- The file name becomes the name of the song, best like this:
+                                     Artist - Title.mp3
+- If you like, add a text file with the same name that says what the song
+  is like:                           Artist - Title.txt
+  For example: slow, warm, a bit sad, good for a quiet evening.
+  The residents cannot hear the sound. They know the artist, the title and
+  this text, so one or two sentences help a lot.
+
+The game never changes, renames or deletes your files.
+New songs show up within a minute. Git ignores the songs in this folder.

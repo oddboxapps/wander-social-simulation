@@ -1,0 +1,27 @@
+# Made by the game while you play. These files are private: do not publish them.
+wander-diary/
+wander-diary-*/
+wander-connection.json
+wander-connection.json.tmp
+rig-tunnel.txt
+tv-channel.json
+books/page-key.js
+books/fetched.json
+books/*.txt
+books/*.new
+*.new
+*.log
+.env
+backup/
+
+# Your own songs and films stay on your PC
+music/*
+!music/READ ME.txt
+videos/*
+!videos/READ ME.txt
+
+# Other
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini

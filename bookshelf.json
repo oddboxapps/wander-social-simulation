@@ -1,0 +1,157 @@
+{
+  "help": [
+    "The books on the shelf in the living room. You can change them in the game: click the bookshelf.",
+    "You can also change this file by hand. The game notices it within a minute. address: a book page on Project Gutenberg, such as https://www.gutenberg.org/ebooks/35",
+    "start and stop: the first words of the real text, and words where it ends, so that nobody has to read a table of contents. You can leave them out.",
+    "died: the year in which the author (and the translator) died. In the EU a book is free 70 years after that year."
+  ],
+  "books": [
+    {
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "year": 1892,
+      "kind": "detective stories",
+      "about": "Twelve cases of the clever detective Sherlock Holmes in London, told by his friend Doctor Watson.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/1661",
+      "source": "Project Gutenberg",
+      "died": 1930,
+      "start": "To Sherlock Holmes she is always"
+    },
+    {
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "year": 1883,
+      "kind": "adventure",
+      "about": "The boy Jim Hawkins finds a map and sails off to look for pirate gold, with a one-legged cook on board.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/120",
+      "source": "Project Gutenberg",
+      "died": 1894,
+      "start": "Squire Trelawney, Dr. Livesey"
+    },
+    {
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "year": 1895,
+      "kind": "science fiction",
+      "about": "An inventor travels to the far future and finds two very different peoples there. A short novel.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/35",
+      "source": "Project Gutenberg",
+      "died": 1946
+    },
+    {
+      "title": "Three Men in a Boat",
+      "author": "Jerome K. Jerome",
+      "year": 1889,
+      "kind": "humour",
+      "about": "Three friends and a dog take a boat trip on the Thames, and nothing goes the way they planned.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/308",
+      "source": "Project Gutenberg",
+      "died": 1927,
+      "start": "There were four of us"
+    },
+    {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "year": 1813,
+      "kind": "romance",
+      "about": "Elizabeth Bennet and the proud Mister Darcy misjudge each other, in a world where everybody talks about marriage.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/42671",
+      "source": "Project Gutenberg",
+      "died": 1817,
+      "start": "It is a truth universally acknowledged",
+      "stop": "Transcriber's note:"
+    },
+    {
+      "title": "The Happy Prince and Other Tales",
+      "author": "Oscar Wilde",
+      "year": 1888,
+      "kind": "fairy tales",
+      "about": "Five short fairy tales about kindness, love and selfishness, among them a golden statue and a little swallow.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/902",
+      "source": "Project Gutenberg",
+      "died": 1900,
+      "start": "High above the city, on a tall column",
+      "stop": "Printed by BALLANTYNE"
+    },
+    {
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "year": 1843,
+      "kind": "ghost story",
+      "about": "The miser Scrooge hates Christmas, until ghosts come to visit him on Christmas Eve.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/46",
+      "source": "Project Gutenberg",
+      "died": 1870,
+      "start": "Marley was dead: to begin with"
+    },
+    {
+      "title": "The Thoughts of Marcus Aurelius",
+      "author": "Marcus Aurelius, translated by George Long",
+      "year": 180,
+      "kind": "philosophy",
+      "about": "A Roman emperor writes notes to himself about living calmly, honestly and without fear.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/15877",
+      "source": "Project Gutenberg",
+      "died": 1879,
+      "start": "From my grandfather Verus",
+      "stop": "INDEXES. INDEX OF TERMS."
+    },
+    {
+      "title": "Songs of Innocence and of Experience",
+      "author": "William Blake",
+      "year": 1794,
+      "kind": "poetry",
+      "about": "Short poems about childhood, joy, fear and the hard sides of life. Among them is the one about the tiger.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/1934",
+      "source": "Project Gutenberg",
+      "died": 1827,
+      "start": "Piping down the valleys wild"
+    },
+    {
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year": 1865,
+      "kind": "children's classic",
+      "about": "Alice follows a white rabbit down a hole and lands in a country where nothing makes sense.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/11",
+      "source": "Project Gutenberg",
+      "died": 1898,
+      "start": "Alice was beginning to get very tired"
+    },
+    {
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "year": 1897,
+      "kind": "horror",
+      "about": "A young lawyer visits a count in a lonely castle. The story is told in diaries and letters.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/345",
+      "source": "Project Gutenberg",
+      "died": 1912,
+      "start": "_3 May. Bistritz._"
+    },
+    {
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "year": 1903,
+      "kind": "nature story",
+      "about": "The dog Buck is taken from a warm home to the cold north, where he has to learn to survive.",
+      "language": "English",
+      "address": "https://www.gutenberg.org/ebooks/215",
+      "source": "Project Gutenberg",
+      "died": 1916,
+      "start": "Buck did not read the newspapers"
+    }
+  ],
+  "away": []
+}

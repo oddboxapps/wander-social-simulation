@@ -1,0 +1,18 @@
+VIDEOS FOR THE CINEMA
+
+The cinema shows movie trailers from the internet. They are listed in the
+file  cinema-trailers.json  next to the game. This folder is not used as
+long as that file says       "show": "trailers"
+
+To see your own clips instead, change that line in
+cinema-trailers.json to     "show": "my clips"
+and put your clips in this folder.
+
+- Best format: MP4 with H.264 video and AAC audio. WebM works too.
+- AVI, WMV and most MKV files do not play in Chrome.
+- The file name becomes the title:   Trip to the beach.mp4
+- If you like, add a text file with the same name that says what happens
+  in the clip:                       Trip to the beach.txt
+
+The game never changes, renames or deletes your files.
+New clips show up within a minute. Git ignores the clips in this folder.
